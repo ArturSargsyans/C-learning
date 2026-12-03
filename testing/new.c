@@ -3,7 +3,7 @@
 
 int main(void)
 {
-	printf("%lu\n", sizeof(short));
+	printf("%lu\n", sizeof(unsigned int));
 
 	return 0;
 
